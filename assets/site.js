@@ -129,7 +129,42 @@
         paint(cell);
       });
       totals();
+      renderYear();
       if (stagger && !calm) setTimeout(function () { cells.forEach(function (c) { c.style.setProperty("--d", "0ms"); }); }, 900);
+    }
+    /* Twelve small months under the tool, from this month on. They follow the same start date,
+       version and tapped days as the big calendar, and are what the Print button prints. */
+    function renderYear() {
+      var year = doc.querySelector("[data-year]");
+      if (!year) return;
+      year.textContent = "";
+      for (var n = 0; n < 12; n++) {
+        var first = new Date(today.getFullYear(), today.getMonth() + n, 1);
+        var month = doc.createElement("div");
+        month.className = "ym";
+        var title = doc.createElement("h3");
+        title.textContent = first.toLocaleDateString("en", { month: "long", year: "numeric" });
+        month.appendChild(title);
+        var days = doc.createElement("div");
+        days.className = "yd";
+        "SMTWTFS".split("").forEach(function (letter) {
+          var head = doc.createElement("em");
+          head.textContent = letter;
+          days.appendChild(head);
+        });
+        for (var gap = 0; gap < first.getDay(); gap++) days.appendChild(doc.createElement("i"));
+        var count = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
+        for (var d = 1; d <= count; d++) {
+          var kind = kindOn(new Date(first.getFullYear(), first.getMonth(), d));
+          var day = doc.createElement("span");
+          day.dataset.s = kind;
+          day.textContent = d;
+          if (kind) { var mark = doc.createElement("b"); mark.textContent = LETTER[kind]; day.appendChild(mark); }
+          days.appendChild(day);
+        }
+        month.appendChild(days);
+        year.appendChild(month);
+      }
     }
     function setCycle(cycle, hours) {
       state.cycle = cycle;
@@ -149,6 +184,7 @@
       state.edits[iso(cell.date)] = next;
       paint(cell);
       totals();
+      renderYear();
       box.dispatchEvent(new CustomEvent("cal:touch", { bubbles: true }));
     });
     each(picks, function (button) {
@@ -185,6 +221,14 @@
     return { setCycle: setCycle, picks: picks };
   }
   each(doc.querySelectorAll("[data-cal]"), calendar);
+  /* Print only the 12-month calendar: the class is on while the print dialog is open. */
+  each(doc.querySelectorAll("[data-year-print]"), function (button) {
+    button.addEventListener("click", function () {
+      doc.documentElement.classList.add("print-year");
+      window.print();
+    });
+  });
+  window.addEventListener("afterprint", function () { doc.documentElement.classList.remove("print-year"); });
 
   /* ---------- The stage at the top of the home page ----------
      Four key features, each a tab with its own small demo. It moves on by itself until the

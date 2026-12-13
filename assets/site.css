@@ -301,6 +301,50 @@ section { scroll-margin-top: 76px; }
   border-radius: 14px; background: var(--ink); color: var(--paper); transition: transform .2s ease; }
 .btn:hover { transform: translateY(-2px); }
 .btn.line { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); word-break: break-word; }
+/* Pattern pages: twelve small months, and a print view of just those */
+.yearblock { padding: 44px 0 10px; }
+.yearhead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 24px; margin-bottom: 22px; }
+.yearhead h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.15; font-weight: 800; }
+.yearhead p { color: var(--muted); font-size: 15.5px; margin-top: 6px; max-width: 34em; }
+.yearhead .btn { margin-top: 0; border: 0; cursor: pointer; font: 700 16px/1.2 var(--sans); }
+.year { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.ym { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px 12px 12px; }
+.ym h3 { font-size: 14.5px; margin: 0 0 8px 2px; }
+.yd { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
+.yd em { font: 700 10px/1 var(--sans); font-style: normal; text-align: center; color: var(--muted); padding: 2px 0 4px; }
+.yd span { position: relative; aspect-ratio: 1; display: grid; place-items: center; border-radius: 6px; background: var(--soft);
+  font: 600 11.5px/1 var(--sans); font-variant-numeric: tabular-nums; }
+.yd span b { display: none; }
+.yd span[data-s="D"] { background: var(--day); color: #2A1B02; }
+.yd span[data-s="N"] { background: var(--night); color: #fff; }
+.yd span[data-s="L"] { background: var(--long); color: #fff; }
+.yearkey { margin-top: 14px; }
+.yearfoot { display: none; }
+@media (max-width: 1080px) { .year { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .year { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .ym { padding: 12px 8px 8px; } }
+@media (max-width: 380px) { .year { grid-template-columns: minmax(0, 1fr); } }
+@media print {
+  .print-year body > *:not(main), .print-year main > *:not(.yearblock), .print-year .yearhead .btn, .print-year .yearhead p { display: none !important; }
+  .print-year, .print-year body { background: #fff !important; color: #000 !important; }
+  .print-year .yearblock { padding: 0; }
+  .print-year .wrap { max-width: none; padding: 0; }
+  .print-year .yearhead h2 { font-size: 20px; color: #000; }
+  .print-year .year { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .print-year .ym { background: #fff; border: 1px solid #bbb; border-radius: 8px; padding: 8px 6px 6px; break-inside: avoid; }
+  .print-year .ym h3 { color: #000; font-size: 12px; }
+  .print-year .yd em { color: #555; }
+  .print-year .yd span { background: #fff; color: #000; border: 1px solid #ddd; border-radius: 4px; font-size: 9px; aspect-ratio: 1 / .8;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  /* The letter is there so the page still reads when printed in black and white. */
+  .print-year .yd span b { display: block; position: absolute; right: 1px; bottom: 0; font: 800 6.5px/1 var(--sans); }
+  .print-year .yd span[data-s="D"] { background: var(--day); border-color: #a66a10; }
+  .print-year .yd span[data-s="N"] { background: var(--night); border-color: #26306b; }
+  .print-year .yd span[data-s="L"] { background: var(--long); border-color: #8a3848; }
+  .print-year .yearkey, .print-year .yearkey span { color: #000; }
+  .print-year .yearfoot { display: block; margin-top: 10px; font-size: 10px; color: #555; }
+  @page { margin: 12mm; }
+}
+
 /* For teams: the scheduling website and its plans */
 .teamdo { margin: 0 0 34px; }
 .teamplans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
