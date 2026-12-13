@@ -301,6 +301,21 @@ section { scroll-margin-top: 76px; }
   border-radius: 14px; background: var(--ink); color: var(--paper); transition: transform .2s ease; }
 .btn:hover { transform: translateY(-2px); }
 .btn.line { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); word-break: break-word; }
+/* For teams: the scheduling website and its plans */
+.teamdo { margin: 0 0 34px; }
+.teamplans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+.teamplans .plan { padding: 24px 22px; }
+.teamplans .plan h3 { font-size: 21px; }
+.teamplans .plan > p { margin-bottom: 12px; }
+.teamplans .list { margin-bottom: 0; font-size: 15px; }
+.cost { display: flex; align-items: baseline; gap: 8px; margin-bottom: 18px; }
+.cost b { font: 800 30px/1.1 var(--round); font-variant-numeric: tabular-nums; }
+.cost span { font-size: 14px; color: var(--muted); }
+.teamgo { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 26px; }
+.teamgo .btn { margin-top: 0; }
+.teamgo span { font-size: 15px; color: var(--muted); max-width: 30em; }
+@media (max-width: 1080px) { .teamplans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .teamplans { grid-template-columns: minmax(0, 1fr); } }
 .region { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 14px; font-weight: 700; font-size: 15px; }
 .region select { font: 600 15px/1.2 var(--sans); color: var(--ink); background: var(--soft); border: 1px solid var(--line); border-radius: 12px;
   padding: 9px 12px; max-width: 100%; cursor: pointer; }
