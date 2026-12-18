@@ -10,8 +10,8 @@
 <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png">
 <link rel="icon" sizes="48x48" href="favicon.ico">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=56d05afe">
-<title>DuPont Schedule: 12-Hour Rotation Example, Calendar | Shiftloop</title>
+<link rel="stylesheet" href="assets/site.css?v=b4de2ec1">
+<title>DuPont Schedule: 12-Hour Rotation Example, 2027 Calendar | Shiftloop</title>
 <meta name="description" content="The 12-hour DuPont work schedule, week by week: a 28-day rotation with seven days off in a row. Example, hours a week and a free calendar from your own start date.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Shiftloop">
@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://shiftloopapp.com/dupont-schedule.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Shiftloop", "item": "https://shiftloopapp.com/"}, {"@type": "ListItem", "position": 2, "name": "Shift patterns", "item": "https://shiftloopapp.com/shift-patterns.html"}, {"@type": "ListItem", "position": 3, "name": "DuPont schedule", "item": "https://shiftloopapp.com/dupont-schedule.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many hours a week is the DuPont schedule?", "acceptedAnswer": {"@type": "Answer", "text": "42 hours a week on average with 12-hour shifts: 14 shifts in every 28 days."}}, {"@type": "Question", "name": "How many days off do you get on the DuPont schedule?", "acceptedAnswer": {"@type": "Answer", "text": "14 days off in every 28-day cycle, which is about 183 days off a year."}}, {"@type": "Question", "name": "How many days off in a row do you get on the DuPont schedule?", "acceptedAnswer": {"@type": "Answer", "text": "Seven, at the end of every 28-day cycle. There are also two three-day breaks and a single day off earlier in the cycle."}}, {"@type": "Question", "name": "Can I put the DuPont schedule on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shiftloop for iPhone has it built in as “DuPont”. Choose it under Repeat pattern, say where you are in the cycle, and it fills your calendar as far ahead as you need. The app is free to download."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many hours a week is the DuPont schedule?", "acceptedAnswer": {"@type": "Answer", "text": "42 hours a week on average with 12-hour shifts: 14 shifts in every 28 days."}}, {"@type": "Question", "name": "How many days off do you get on the DuPont schedule?", "acceptedAnswer": {"@type": "Answer", "text": "14 days off in every 28-day cycle, which is about 183 days off a year."}}, {"@type": "Question", "name": "How many days off in a row do you get on the DuPont schedule?", "acceptedAnswer": {"@type": "Answer", "text": "Seven, at the end of every 28-day cycle. There are also two three-day breaks and a single day off earlier in the cycle."}}, {"@type": "Question", "name": "Is there a DuPont schedule calendar for 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The calendar on this page shows every month of 2027. Set the first day of your cycle and it fills in the whole year. It is free, and you can print it."}}, {"@type": "Question", "name": "Can I put the DuPont schedule on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shiftloop for iPhone has it built in as “DuPont”. Choose it under Repeat pattern, say where you are in the cycle, and it fills your calendar as far ahead as you need. The app is free to download."}}]}</script>
 </head>
 <body>
 
@@ -100,12 +100,16 @@
 <section class="yearblock"><div class="wrap">
   <div class="yearhead">
     <div>
-      <h2>DuPont schedule: the next 12 months</h2>
-      <p>It follows the start date and version you chose above, and any days you changed. Print it for the fridge or your locker.</p>
+      <h2 data-year-head>DuPont schedule 2027 calendar</h2>
+      <p>Every month, from the start date and version you chose above, with any days you changed. Print it for the fridge or your locker.</p>
     </div>
     <button type="button" class="btn" data-year-print>Print this calendar</button>
   </div>
-  <div class="year" data-year></div>
+  <div class="picks yearpicks" role="group" aria-label="Months to show">
+    <button type="button" data-year-view="2027" data-head="DuPont schedule 2027 calendar" aria-pressed="true">2027</button>
+    <button type="button" data-year-view="next" data-head="DuPont schedule: the next 12 months" aria-pressed="false">Next 12 months</button>
+  </div>
+  <div class="year" data-year="2027"></div>
   <p class="key yearkey"><span><i style="--c: var(--day)"></i>Day</span><span><i style="--c: var(--night)"></i>Night</span><span><i style="--c: var(--soft)"></i>Off</span></p>
   <p class="yearfoot">DuPont schedule · shiftloopapp.com</p>
 </div></section>
@@ -139,6 +143,10 @@
       <details>
         <summary>How many days off in a row do you get on the DuPont schedule?</summary>
         <p>Seven, at the end of every 28-day cycle. There are also two three-day breaks and a single day off earlier in the cycle.</p>
+      </details>
+      <details>
+        <summary>Is there a DuPont schedule calendar for 2027?</summary>
+        <p>Yes. The calendar on this page shows every month of 2027. Set the first day of your cycle and it fills in the whole year. It is free, and you can print it.</p>
       </details>
       <details>
         <summary>Can I put the DuPont schedule on my phone?</summary>
@@ -270,7 +278,7 @@
   </div>
   <p class="legal">© 2026 Mehta Foundry. Screens show sample data. Apple, iPhone, iPad, Apple Watch, iCloud and App Store are trademarks of Apple Inc.</p>
 </div></footer>
-<script src="assets/site.js?v=56d05afe" defer></script>
+<script src="assets/site.js?v=b4de2ec1" defer></script>
 
 </body>
 </html>

@@ -324,7 +324,7 @@ section { scroll-margin-top: 76px; }
 @media (max-width: 760px) { .year { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .ym { padding: 12px 8px 8px; } }
 @media (max-width: 380px) { .year { grid-template-columns: minmax(0, 1fr); } }
 @media print {
-  .print-year body > *:not(main), .print-year main > *:not(.yearblock), .print-year .yearhead .btn, .print-year .yearhead p { display: none !important; }
+  .print-year body > *:not(main), .print-year main > *:not(.yearblock), .print-year .yearhead .btn, .print-year .yearhead p, .print-year .yearpicks { display: none !important; }
   .print-year, .print-year body { background: #fff !important; color: #000 !important; }
   .print-year .yearblock { padding: 0; }
   .print-year .wrap { max-width: none; padding: 0; }

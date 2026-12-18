@@ -132,14 +132,18 @@
       renderYear();
       if (stagger && !calm) setTimeout(function () { cells.forEach(function (c) { c.style.setProperty("--d", "0ms"); }); }, 900);
     }
-    /* Twelve small months under the tool, from this month on. They follow the same start date,
-       version and tapped days as the big calendar, and are what the Print button prints. */
+    /* Twelve small months under the tool: a calendar year (the page names it), or the next twelve
+       months from this one. They follow the same start date, version and tapped days as the big
+       calendar, and are what the Print button prints. */
+    var yearView = "";
     function renderYear() {
       var year = doc.querySelector("[data-year]");
       if (!year) return;
+      var named = Number(yearView || year.dataset.year);
+      var from = named ? new Date(named, 0, 1) : new Date(today.getFullYear(), today.getMonth(), 1);
       year.textContent = "";
       for (var n = 0; n < 12; n++) {
-        var first = new Date(today.getFullYear(), today.getMonth() + n, 1);
+        var first = new Date(from.getFullYear(), from.getMonth() + n, 1);
         var month = doc.createElement("div");
         month.className = "ym";
         var title = doc.createElement("h3");
@@ -192,6 +196,16 @@
         each(picks, function (b) { b.setAttribute("aria-pressed", String(b === button)); });
         setCycle(button.dataset.cycle, Number(button.dataset.hours || state.hours));
         box.dispatchEvent(new CustomEvent("cal:touch", { bubbles: true }));
+      });
+    });
+    var yearPicks = doc.querySelectorAll("[data-year-view]");
+    each(yearPicks, function (button) {
+      button.addEventListener("click", function () {
+        each(yearPicks, function (b) { b.setAttribute("aria-pressed", String(b === button)); });
+        yearView = button.dataset.yearView;
+        var head = doc.querySelector("[data-year-head]");
+        if (head) head.textContent = button.dataset.head;
+        renderYear();
       });
     });
     each(box.querySelectorAll("[data-cal-prev], [data-cal-next]"), function (button) {
