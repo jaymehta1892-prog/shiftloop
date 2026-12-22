@@ -572,3 +572,25 @@ details p { margin: 2px 0 12px; }
 /* The comparison table on the patterns page uses the full width. */
 .prose.wide { max-width: none; }
 .prose.wide .tablewrap table { min-width: 760px; }
+
+/* Small-business pages: an example week, and the four-card "who it's for" row on the home page. */
+.ways.four { grid-template-columns: repeat(4, 1fr); }
+.ways.four .way { padding: 24px 20px 22px; }
+.ways.four .way h3 { font-size: 19.5px; }
+.ways.four .way p { font-size: 15.5px; }
+@media (max-width: 1080px) { .ways.four { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) { .ways.four { grid-template-columns: 1fr; } }
+.bizweek { padding: 8px 0 40px; }
+.bizweek h2 { font-size: 24px; margin: 0 0 4px; }
+.weeknote { font-size: 13.5px; color: var(--muted); margin-top: 12px; }
+.tablewrap.rota table { min-width: 720px; font-size: 14.5px; }
+.tablewrap.rota th, .tablewrap.rota td { vertical-align: middle; padding: 10px 10px; }
+.tablewrap.rota tbody th { width: 17%; font-weight: 700; padding-left: 16px; }
+.tablewrap.rota thead th:first-child { padding-left: 16px; }
+.tablewrap.rota tbody th small { display: block; font-weight: 500; font-size: 12.5px; color: var(--muted); }
+.tablewrap.rota td span { display: inline-block; padding: 6px 9px; border-radius: 9px; font-weight: 700; font-size: 13.5px; white-space: nowrap;
+  color: var(--ink); background: color-mix(in srgb, var(--c) 24%, transparent); border-left: 3px solid var(--c); }
+.tablewrap.rota td.off { color: var(--muted); font-size: 13px; opacity: .7; }
+.bizprice { margin-top: 26px; color: var(--muted); font-size: 16px; }
+.bizprice b { color: var(--ink); }
+.bizmore { margin-top: 22px; color: var(--muted); font-size: 15.5px; }
