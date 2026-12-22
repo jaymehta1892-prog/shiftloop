@@ -35,19 +35,23 @@ Each page explains one rotation, with a calendar you can start on your own date 
 - [5-5-4 shift schedule](https://shiftloopapp.com/5-5-4-shift-schedule.html): 5 on 3 off, 5 on 4 off, 4 on 4 off. 39.2 hours a week on average with 10-hour shifts. Free 2027 calendar.
 - [5 on 3 off shift pattern](https://shiftloopapp.com/5-on-3-off-shift-pattern.html): Five shifts, then three days off. 43.8 hours a week on average with 10-hour shifts. Free 2027 calendar.
 - [48/96 schedule](https://shiftloopapp.com/48-96-schedule.html): Two 24-hour shifts, then four days off. 56 hours a week on average with 24-hour shifts. Free 2027 calendar.
+- [5 on 2 off schedule](https://shiftloopapp.com/5-on-2-off-schedule.html): Five shifts, then two days off, every week. 40 hours a week on average with 8-hour shifts. Free 2027 calendar.
+- [3 on 4 off schedule](https://shiftloopapp.com/3-on-4-off-schedule.html): Three shifts, then four days off, every week. 36 hours a week on average with 12-hour shifts. Free 2027 calendar.
+- [24/72 schedule](https://shiftloopapp.com/24-72-schedule.html): One 24-hour shift, then three days off. 42 hours a week on average with 24-hour shifts. Free 2027 calendar.
+- [Kelly schedule](https://shiftloopapp.com/kelly-schedule.html): Three 24-hour shifts in five days, then four days off. 56 hours a week on average with 24-hour shifts. Free 2027 calendar.
 
 ## Guides and comparisons
 
 - [Shiftloop vs NurseGrid](https://shiftloopapp.com/shiftloop-vs-nursegrid.html): An honest comparison of Shiftloop and NurseGrid for nurses: shift calendars, pay and overtime tracking, roster scanning, shift swaps and privacy.
 - [Shiftloop vs Supershift](https://shiftloopapp.com/shiftloop-vs-supershift.html): Shiftloop and Supershift compared: rotations, pay and overtime, scanning a roster from a photo, Apple Watch, privacy and price.
 - [Shiftloop vs My Shift Planner](https://shiftloopapp.com/shiftloop-vs-my-shift-planner.html): Shiftloop and My Shift Planner compared for iPhone: shift patterns, pay and overtime, reading a roster from a photo, Apple Watch, time off and price.
-- [Shiftloop vs Spoke](https://shiftloopapp.com/shiftloop-vs-spoke.html): Shiftloop and Spoke (Shift Day Work Calendar) compared for iPhone: rotations, pay and overtime, reading a roster from a photo, widgets, Apple Watch and price.
-- [Overtime on 12-hour shifts, explained](https://shiftloopapp.com/overtime-12-hour-shifts.html): How overtime works when you work 12-hour shifts: weekly and daily overtime rules in the US, California, Ontario, BC, Alberta and the UK, with worked examples.
+- [Shiftloop vs Spoke](https://shiftloopapp.com/shiftloop-vs-spoke.html): Shiftloop and Spoke (Shift Day Work Calendar) compared for iPhone: rotations, pay and overtime, roster photos, widgets, Apple Watch and price.
+- [Overtime on 12-hour shifts, explained](https://shiftloopapp.com/overtime-12-hour-shifts.html): How overtime works on 12-hour shifts: weekly and daily rules in the US, California, Ontario, BC, Alberta and the UK, with worked examples.
 - [Turn a photo of your roster into your calendar](https://shiftloopapp.com/roster-scanner.html): Take a photo of your work roster, or use a screenshot or PDF, and Shiftloop for iPhone reads your shifts into your calendar. On-device, nothing uploaded.
-- [Shift pattern hours compared](https://shiftloopapp.com/shift-pattern-hours.html): How many hours a week and a year each shift pattern works, how many shifts a month, and how many days off: 4 on 4 off, Pitman, Panama, DuPont, 5-5-4, 24/48 and more.
-- [Shift calendar apps for iPhone, compared](https://shiftloopapp.com/best-shift-calendar-apps-iphone.html): Five shift calendar apps for iPhone compared: Shiftloop, NurseGrid, Supershift, My Shift Planner and Spoke. What each does best, what it costs and who it suits.
-- [A shift calendar app for nurses](https://shiftloopapp.com/shift-calendar-app-for-nurses.html): How nurses use a shift calendar app: three 12-hour shifts a week, rosters that change every few weeks, night and weekend differentials, and checking the paycheck for missed overtime.
-- [A shift calendar app for firefighters](https://shiftloopapp.com/firefighter-shift-calendar-app.html): A shift calendar app for firefighters on 24-hour shifts: 24 on 48 off, 48/96 and A, B, C shift rotations on your iPhone, with Kelly days, trades and a free printable calendar.
+- [Shift pattern hours compared](https://shiftloopapp.com/shift-pattern-hours.html): Hours a week and a year, shifts a month and days off for each shift pattern: 4 on 4 off, Pitman, Panama, DuPont, 5-5-4, 24/48 and more.
+- [Shift calendar apps for iPhone, compared](https://shiftloopapp.com/best-shift-calendar-apps-iphone.html): Five shift calendar apps for iPhone compared: Shiftloop, NurseGrid, Supershift, My Shift Planner and Spoke. What each does best and who it suits.
+- [A shift calendar app for nurses](https://shiftloopapp.com/shift-calendar-app-for-nurses.html): A shift calendar app for nurses: scan your roster, track 12-hour shifts, count night and weekend differentials, and check your paycheck for overtime.
+- [A shift calendar app for firefighters](https://shiftloopapp.com/firefighter-shift-calendar-app.html): A shift calendar app for firefighters: 24/48, 48/96 and A, B, C shift rotations on your iPhone, with Kelly days, trades and a printable calendar.
 
 ## Optional
 
