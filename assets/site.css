@@ -52,9 +52,10 @@ section { scroll-margin-top: 76px; }
 /* The same links on a phone, behind a menu button. */
 .menu { display: none; }
 @media (max-width: 860px) {
-  .menu { display: block; }
+  .menu { display: block; border: 0; padding: 0; }
   .menu summary { list-style: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; cursor: pointer; color: var(--ink); }
   .menu summary::-webkit-details-marker { display: none; }
+  .menu summary::after { content: none; }
   .menu summary svg { width: 24px; height: 24px; }
   .menu[open] summary { background: var(--soft); }
   .top:has(.menu[open]) { background: var(--paper); }
