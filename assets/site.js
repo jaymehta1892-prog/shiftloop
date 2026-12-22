@@ -26,6 +26,12 @@
   }
 
   /* Rise into place when scrolled into view. */
+  // The phone menu closes once a link in it is chosen (links to a part of this page don't reload it).
+  var navMenu = doc.querySelector(".menu");
+  if (navMenu) navMenu.addEventListener("click", function (event) {
+    if (event.target.closest && event.target.closest("a")) navMenu.removeAttribute("open");
+  });
+
   var revealed = doc.querySelectorAll("[data-reveal]");
   function show(el) {
     el.classList.add("in");
