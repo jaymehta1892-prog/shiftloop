@@ -504,6 +504,8 @@ details p { margin: 2px 0 12px; }
 .tablewrap th, .tablewrap td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
 .tablewrap thead th { font-weight: 800; background: var(--soft); }
 .tablewrap tbody th { font-weight: 600; width: 34%; }
+/* Wide tables (five columns or more) need the room for their cells, not for the row names. */
+.tablewrap table:has(thead th:nth-child(5)) tbody th { width: 17%; }
 .tablewrap tr:last-child th, .tablewrap tr:last-child td { border-bottom: 0; }
 .tablewrap .yes { font-weight: 700; color: var(--ok, #1f9d55); }
 .tablewrap .no { color: var(--muted); }
